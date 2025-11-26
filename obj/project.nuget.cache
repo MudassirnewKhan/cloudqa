@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Wd/sdkXEwLI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mudas\\OneDrive\\Desktop\\project development\\internship\\cloudqa\\cloudqa.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mudas\\.nuget\\packages\\selenium.webdriver\\4.38.0\\selenium.webdriver.4.38.0.nupkg.sha512",
+    "C:\\Users\\mudas\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\selenium.webdriver.chromedriver.142.0.7444.17500.nupkg.sha512"
+  ],
+  "logs": []
+}
